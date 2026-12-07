@@ -379,6 +379,453 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "title": "특별시정",
+          "periods": [
+            {
+              "name": "인원점검, 휴대폰수거 유의사항 안내, 자율학습 및 주변정리",
+              "start": "08:20",
+              "end": "08:35",
+              "no_countdown": false,
+              "id": "row-3d50782e-ba4e-4a7a-ba35-0eb51e620984",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "고사실로 이동 이동반 응시 학생",
+              "start": "08:35",
+              "end": "08:45",
+              "no_countdown": false,
+              "id": "row-8d0d3efc-45a5-40d0-9cda-a99adca03a3d",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "휴식",
+              "start": "08:45",
+              "end": "08:55",
+              "no_countdown": false,
+              "id": "row-5b883021-d975-4fe0-81f6-ff8c41235421",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "1교시",
+              "start": "09:00",
+              "end": "09:45",
+              "no_countdown": false,
+              "id": "row-076d812a-2dc3-4325-b250-7a86156e2f76",
+              "lesson_period": 1,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "2교시",
+              "start": "10:00",
+              "end": "10:45",
+              "no_countdown": false,
+              "id": "row-a6699ee5-8a10-4f19-a1bd-8a826e609f7f",
+              "lesson_period": 2,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "3교시",
+              "start": "11:00",
+              "end": "11:45",
+              "no_countdown": false,
+              "id": "row-c259e03c-b1c6-4e21-9463-4d93912244f3",
+              "lesson_period": 3,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "4교시",
+              "start": "11:55",
+              "end": "12:35",
+              "no_countdown": false,
+              "id": "row-0c03ea1c-d0d6-4252-9138-ece9c3a121a1",
+              "lesson_period": 4,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "점심시간",
+              "start": "12:35",
+              "end": "13:25",
+              "no_countdown": false,
+              "id": "row-b3d14075-a972-4d0f-bad5-0bc9ee9053ca",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "5교시",
+              "start": "13:25",
+              "end": "14:05",
+              "no_countdown": false,
+              "id": "row-956b00fc-678c-4924-b534-b8c873e94735",
+              "lesson_period": 5,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "6교시",
+              "start": "14:15",
+              "end": "14:55",
+              "no_countdown": false,
+              "id": "row-142c5dcc-892c-4bb5-97b7-21816a003f8f",
+              "lesson_period": 6,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "7교시",
+              "start": "15:05",
+              "end": "15:45",
+              "no_countdown": false,
+              "id": "row-16a0f160-f419-409d-8583-2dbdcad4abbe",
+              "lesson_period": 7,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "preserve_first_row": true
+        },
+        {
+          "date": "2026-12-09",
+          "title": "특별시정",
+          "periods": [
+            {
+              "name": "인원점검, 휴대폰수거 유의사항 안내, 자율학습 및 주변정리",
+              "start": "08:20",
+              "end": "08:35",
+              "no_countdown": false,
+              "id": "row-3d50782e-ba4e-4a7a-ba35-0eb51e620984",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "고사실로 이동 이동반 응시 학생",
+              "start": "08:35",
+              "end": "08:45",
+              "no_countdown": false,
+              "id": "row-8d0d3efc-45a5-40d0-9cda-a99adca03a3d",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "휴식",
+              "start": "08:45",
+              "end": "08:55",
+              "no_countdown": false,
+              "id": "row-5b883021-d975-4fe0-81f6-ff8c41235421",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "1교시",
+              "start": "09:00",
+              "end": "09:45",
+              "no_countdown": false,
+              "id": "row-076d812a-2dc3-4325-b250-7a86156e2f76",
+              "lesson_period": 1,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "2교시",
+              "start": "10:00",
+              "end": "10:45",
+              "no_countdown": false,
+              "id": "row-a6699ee5-8a10-4f19-a1bd-8a826e609f7f",
+              "lesson_period": 2,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "3교시",
+              "start": "11:00",
+              "end": "11:45",
+              "no_countdown": false,
+              "id": "row-c259e03c-b1c6-4e21-9463-4d93912244f3",
+              "lesson_period": 3,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "4교시",
+              "start": "11:55",
+              "end": "12:35",
+              "no_countdown": false,
+              "id": "row-0c03ea1c-d0d6-4252-9138-ece9c3a121a1",
+              "lesson_period": 4,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "점심시간",
+              "start": "12:35",
+              "end": "13:25",
+              "no_countdown": false,
+              "id": "row-b3d14075-a972-4d0f-bad5-0bc9ee9053ca",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "5교시",
+              "start": "13:25",
+              "end": "14:05",
+              "no_countdown": false,
+              "id": "row-956b00fc-678c-4924-b534-b8c873e94735",
+              "lesson_period": 5,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "6교시",
+              "start": "14:15",
+              "end": "14:55",
+              "no_countdown": false,
+              "id": "row-142c5dcc-892c-4bb5-97b7-21816a003f8f",
+              "lesson_period": 6,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "7교시",
+              "start": "15:05",
+              "end": "15:45",
+              "no_countdown": false,
+              "id": "row-16a0f160-f419-409d-8583-2dbdcad4abbe",
+              "lesson_period": 7,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "preserve_first_row": true
+        },
+        {
+          "date": "2026-12-10",
+          "title": "특별시정",
+          "periods": [
+            {
+              "name": "인원점검, 휴대폰수거 유의사항 안내, 자율학습 및 주변정리",
+              "start": "08:20",
+              "end": "08:35",
+              "no_countdown": false,
+              "id": "row-3d50782e-ba4e-4a7a-ba35-0eb51e620984",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "고사실로 이동 이동반 응시 학생",
+              "start": "08:35",
+              "end": "08:45",
+              "no_countdown": false,
+              "id": "row-8d0d3efc-45a5-40d0-9cda-a99adca03a3d",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "휴식",
+              "start": "08:45",
+              "end": "08:55",
+              "no_countdown": false,
+              "id": "row-5b883021-d975-4fe0-81f6-ff8c41235421",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "1교시",
+              "start": "09:00",
+              "end": "09:45",
+              "no_countdown": false,
+              "id": "row-076d812a-2dc3-4325-b250-7a86156e2f76",
+              "lesson_period": 1,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "2교시",
+              "start": "10:00",
+              "end": "10:45",
+              "no_countdown": false,
+              "id": "row-a6699ee5-8a10-4f19-a1bd-8a826e609f7f",
+              "lesson_period": 2,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "3교시",
+              "start": "10:55",
+              "end": "11:40",
+              "no_countdown": false,
+              "id": "row-c259e03c-b1c6-4e21-9463-4d93912244f3",
+              "lesson_period": 3,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "4교시",
+              "start": "11:50",
+              "end": "12:30",
+              "no_countdown": false,
+              "id": "row-0c03ea1c-d0d6-4252-9138-ece9c3a121a1",
+              "lesson_period": 4,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "점심시간",
+              "start": "12:30",
+              "end": "13:20",
+              "no_countdown": false,
+              "id": "row-b3d14075-a972-4d0f-bad5-0bc9ee9053ca",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "5교시",
+              "start": "13:20",
+              "end": "14:00",
+              "no_countdown": false,
+              "id": "row-956b00fc-678c-4924-b534-b8c873e94735",
+              "lesson_period": 5,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "6교시",
+              "start": "14:10",
+              "end": "14:50",
+              "no_countdown": false,
+              "id": "row-142c5dcc-892c-4bb5-97b7-21816a003f8f",
+              "lesson_period": 6,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "7교시",
+              "start": "15:00",
+              "end": "15:40",
+              "no_countdown": false,
+              "id": "row-16a0f160-f419-409d-8583-2dbdcad4abbe",
+              "lesson_period": 7,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "preserve_first_row": true
         }
       ]
     }
