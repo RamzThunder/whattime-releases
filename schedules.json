@@ -826,6 +826,248 @@
             }
           ],
           "preserve_first_row": true
+        },
+        {
+          "date": "2026-12-21",
+          "title": "성찰주간",
+          "periods": [
+            {
+              "name": "아침활동 및 학급조회",
+              "start": "08:20",
+              "end": "08:30",
+              "no_countdown": false,
+              "id": "row-d77ba941-dcb7-4266-b0f1-93fcbe09a560",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 1 교시",
+              "start": "08:30",
+              "end": "09:05",
+              "no_countdown": false,
+              "id": "row-f4bae92f-3b40-419f-a1fc-d2dc2351f837",
+              "lesson_period": 1,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 2 교시",
+              "start": "09:15",
+              "end": "09:50",
+              "no_countdown": false,
+              "id": "row-a90f8445-144d-460e-b404-1011e2ca1daf",
+              "lesson_period": 2,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 3 교시",
+              "start": "10:00",
+              "end": "10:35",
+              "no_countdown": false,
+              "id": "row-4f934030-506a-49df-9169-d326c2ea1cc4",
+              "lesson_period": 3,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 4 교시",
+              "start": "10:45",
+              "end": "11:20",
+              "no_countdown": false,
+              "id": "row-2042af96-3c20-45d6-be3d-4355b62f8bb8",
+              "lesson_period": 4,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 5 교시",
+              "start": "11:30",
+              "end": "12:05",
+              "no_countdown": false,
+              "id": "row-048ed3eb-b9b0-4f12-beb3-f3e58d2027df",
+              "lesson_period": 5,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "점심식사(1학년 6교시)",
+              "start": "12:05",
+              "end": "12:55",
+              "no_countdown": false,
+              "id": "row-1f4a0d92-1335-4b7c-85fc-f8c7e70e0105",
+              "lesson_period": 6,
+              "grades": [
+                1
+              ]
+            },
+            {
+              "name": "제 6 교시(1학년 점심시간)",
+              "start": "12:55",
+              "end": "13:30",
+              "no_countdown": false,
+              "id": "row-525bd41b-41fe-4972-8d84-4ff3dddcb839",
+              "lesson_period": 6,
+              "grades": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 7 교시",
+              "start": "13:35",
+              "end": "14:10",
+              "no_countdown": false,
+              "id": "row-09d76411-4b0c-4f6e-8276-6cb6cff55f22",
+              "lesson_period": 7,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "preserve_first_row": true
+        },
+        {
+          "date": "2026-12-22",
+          "title": "성찰주간",
+          "periods": [
+            {
+              "name": "아침활동 및 학급조회",
+              "start": "08:20",
+              "end": "08:30",
+              "no_countdown": false,
+              "id": "row-d77ba941-dcb7-4266-b0f1-93fcbe09a560",
+              "lesson_period": 0,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 1 교시",
+              "start": "08:30",
+              "end": "09:05",
+              "no_countdown": false,
+              "id": "row-f4bae92f-3b40-419f-a1fc-d2dc2351f837",
+              "lesson_period": 1,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 2 교시",
+              "start": "09:15",
+              "end": "09:50",
+              "no_countdown": false,
+              "id": "row-a90f8445-144d-460e-b404-1011e2ca1daf",
+              "lesson_period": 2,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 3 교시",
+              "start": "10:00",
+              "end": "10:35",
+              "no_countdown": false,
+              "id": "row-4f934030-506a-49df-9169-d326c2ea1cc4",
+              "lesson_period": 3,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 4 교시",
+              "start": "10:45",
+              "end": "11:20",
+              "no_countdown": false,
+              "id": "row-2042af96-3c20-45d6-be3d-4355b62f8bb8",
+              "lesson_period": 4,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 5 교시",
+              "start": "11:30",
+              "end": "12:05",
+              "no_countdown": false,
+              "id": "row-048ed3eb-b9b0-4f12-beb3-f3e58d2027df",
+              "lesson_period": 5,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "name": "점심식사(1학년 6교시)",
+              "start": "12:05",
+              "end": "12:55",
+              "no_countdown": false,
+              "id": "row-1f4a0d92-1335-4b7c-85fc-f8c7e70e0105",
+              "lesson_period": 6,
+              "grades": [
+                1
+              ]
+            },
+            {
+              "name": "제 6 교시(1학년 점심시간)",
+              "start": "12:55",
+              "end": "13:30",
+              "no_countdown": false,
+              "id": "row-525bd41b-41fe-4972-8d84-4ff3dddcb839",
+              "lesson_period": 6,
+              "grades": [
+                2,
+                3
+              ]
+            },
+            {
+              "name": "제 7 교시",
+              "start": "13:35",
+              "end": "14:10",
+              "no_countdown": false,
+              "id": "row-09d76411-4b0c-4f6e-8276-6cb6cff55f22",
+              "lesson_period": 7,
+              "grades": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "preserve_first_row": true
         }
       ]
     }
